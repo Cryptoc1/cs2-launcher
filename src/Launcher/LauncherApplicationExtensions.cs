@@ -1,4 +1,4 @@
-using CS2Launcher.AspNetCore.Launcher.Hubs;
+﻿using CS2Launcher.AspNetCore.Launcher.Hubs;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Hosting;
 

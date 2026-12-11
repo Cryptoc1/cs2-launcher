@@ -179,6 +179,7 @@ public sealed class CS2LauncherApplicationBuilder : IHostApplicationBuilder
     {
         Services.AddCS2LauncherApp<TRoot>()
             .AddSingleton( LauncherHostContext.From( Assembly.GetEntryAssembly()! ) )
+            // .AddSingleton( LauncherAppContext.From( typeof( TRoot ).Assembly ) )
             .AddTransient<ILauncherApiClient, LauncherApiClient>()
             .AddTransient<IServerConsoleFactory, ServerConsoleFactory>()
             .AddControllersWithViews();

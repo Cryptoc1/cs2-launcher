@@ -16,8 +16,9 @@
   <ItemGroup>
     <PackageReference Include="AspNet.Security.OpenId.Steam" Version="11.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="$(AspNetCoreVersion)" />
-    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.Common" Version="11.0.0" />
-    <PackageReference Include="Racoon.Extensions.CounterStrike" Version="1.1.13" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.Common" Version="11.1.0" />
+    <PackageReference Include="Racoon.Extensions.CounterStrike" Version="1.1.14" />
   </ItemGroup>
 
   <ItemGroup>

@@ -30,8 +30,8 @@
     <AnalysisLevel>preview-recommended</AnalysisLevel>
 
     <TargetFramework>net11.0</TargetFramework>
-    <AspNetCoreVersion>11.0.0</AspNetCoreVersion>
-    <TargetSdkVersion>11.0.100</TargetSdkVersion>
+    <AspNetCoreVersion>11.0.1</AspNetCoreVersion>
+    <TargetSdkVersion>11.0.101</TargetSdkVersion>
   </PropertyGroup>
 
   <!-- Git Versioning + Metadata -->

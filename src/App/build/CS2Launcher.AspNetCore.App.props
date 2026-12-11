@@ -5,12 +5,19 @@
     <DebuggerSupport Condition=" '$(Configuration)' == 'Debug' ">true</DebuggerSupport>
     <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
     <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
-    <NoDefaultLaunchSettingsFile>true</NoDefaultLaunchSettingsFile>
+    <ExcludeConfigFilesFromBuildOutput>true</ExcludeConfigFilesFromBuildOutput>
     <IsAotCompatible>true</IsAotCompatible>
+    <NoDefaultLaunchSettingsFile>true</NoDefaultLaunchSettingsFile>
     <RunAOTCompilation>true</RunAOTCompilation>
-    <StaticWebAssetProjectMode>Default</StaticWebAssetProjectMode>
+    <!-- <StaticWebAssetProjectMode>Default</StaticWebAssetProjectMode> -->
     <WasmEmitSymbolMap Condition=" '$(Configuration)' == 'Debug' ">true</WasmEmitSymbolMap>
     <WasmEnableWebcil>true</WasmEnableWebcil>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(EnableBrowserProfiler)' == 'true' ">
+    <WasmProfilers>browser</WasmProfilers>
+    <WasmNativeStrip>false</WasmNativeStrip>
+    <WasmNativeDebugSymbols>true</WasmNativeDebugSymbols>
   </PropertyGroup>
 
   <ItemGroup Condition=" '$(UsingMicrosoftNETSdkBlazorWebAssembly)' == 'true' ">
